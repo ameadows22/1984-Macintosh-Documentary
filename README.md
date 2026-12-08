@@ -20,7 +20,8 @@ Source(s)
  https://www.ebsco.com/research-starters/computer
  science/introduction-apple-macintosh/
  https://www.youtube.com/watch?v=wlolwhUPh3w
- https://youtu.be/r119c4PIJGI https://oh42fifty.org/2019/01/29/the-rise-of-apple-inc/ VISUALS https://infinitemac.org/
+ https://youtu.be/r119c4PIJGI https://oh42fifty.org/2019/01/29/the-rise-of-apple-inc/  
+ https://infinitemac.org/
  https://vintageapple.org/inside_r/pdf/Human_Interface_Guidelines_1992.pdf
  https://interface-experience.org/objects/apple-macintosh-plus/
  https://www.emaculation.com/forum/viewtopic.php?t=9742
